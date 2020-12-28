@@ -9,4 +9,4 @@ The default path for resource swapper folder is `<Documents>/idkr/swap` where `<
 It can be changed with Resource Swapper Path setting.
 
 ## Common Usage
-To use custom CSS, create a folder named `css`, and put your CSS file in it. CSS files has to be named `main_custom.css` for game window, `social_custom.css` for social window.
+To use custom CSS, create a folder named `css` inside the swap folder, and put your CSS file in it. CSS files has to be named `main_custom.css` for game window, `social_custom.css` for social window.
