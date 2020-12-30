@@ -36,6 +36,6 @@ Userscripts are loaded with Node's `require()` from renderer process.
 
 ## External resources
 ### Discord Server
-You can join [idkr Discord](https://github.com/Mixaz017/idkr#discord-server) to see userscripts in #userscripts channel.
+You can join [idkr Discord](https://github.com/Mixaz017/idkr#discord-server) to find userscripts in #userscripts channel.
 ### Built-in settings
 https://github.com/Mixaz017/idkr/blob/master/app/exports/settings.js
