@@ -11,4 +11,4 @@ It can be changed with Resource Swapper Path setting.
 ## Common Usage
 Note: Examples in this section are for "Normal" resource swapper mode.
 
-To use custom CSS, create a folder named `css` inside the swap folder, and put your CSS file in it. Files have to be named `main_custom` for game window, `social_custom` for social window.
+To use custom CSS, create a folder named `css` inside the swap folder, and put your CSS file in it. The files have to be named `main_custom` for game window, `social_custom` for social window.
