@@ -1,5 +1,5 @@
 ## How userscripts are loaded
-Userscripts are loaded with Node's `require()` from renderer process.
+Userscripts are loaded with Node's `require()` from a renderer process.
 
 ## Export object structure
 - `name` String (optional) - Name of the script.
@@ -12,7 +12,7 @@ Userscripts are loaded with Node's `require()` from renderer process.
   - `[key: String]` Object - Setting entry.
     - `name` String - Name of the setting.
     - `id` String - ID of the setting.
-    - `cat` String - Category of the setting entry. Adjacent settings with same category will be grouped.
+    - `cat` String - Category of the setting entry. Adjacent settings with the same category will be grouped.
     - `type` String - Type of setting. Valid values are:
       - `checkbox` - Toggle switch. `val` will be Boolean.
       - `slider` - Slider. Requires `min` and `max` properties. `val` will be String.
@@ -29,13 +29,13 @@ Userscripts are loaded with Node's `require()` from renderer process.
     - `set` Function - Function that gets called when new value is set. Also called when initiating the setting.
       - `value` - New value.
       - `init` Boolean - Indicates if this function is called when initiating the settings.
-    - `needsRestart` Boolean (optional) - Set to `true` if the settings needs the page to be refreshed or client to be restarted.
+    - `needsRestart` Boolean (optional) - Set to `true` if the settings need the page to be refreshed or the client to be restarted.
     - `info` String (optional) - Tooltip text that appears when the user hovers over the setting entry.
 - `run` Function (optional) - Function that gets called if loaded with matching `locations` and `platforms`. You should write your main code here.
   - `config` Store - [electron-store](https://www.npmjs.com/package/electron-store) instance object. Can be used to get and set option values.
 
 ## External resources
 ### Discord Server
-You can join [idkr Discord](https://github.com/Mixaz017/idkr#discord-server) to find userscripts in #userscripts channel.
+You can join [idkr Discord](https://github.com/Mixaz017/idkr#discord-server) to find userscripts in the #userscripts channel.
 ### Built-in settings
 https://github.com/Mixaz017/idkr/blob/master/app/exports/settings.js
