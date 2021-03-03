@@ -26,7 +26,7 @@ Userscripts are loaded with Node's `require()` from a renderer process.
       - `[key: String]` String - Option entry. Key will be used as `val`, and value will be visible to users as a label of the option.
     - `placeholder` String (optional) - Placeholder text for text input type.
     - `html` Function - Function that returns `DOMString`. You can set this to `function () { return window.clientUtil.genCSettingsHTML(this) }` for a basic behavior.
-    - `set` Function - Function that gets called when new value is set. Also called when initiating the setting.
+    - `set` Function (optional) - Function that gets called when new value is set. Also called when initiating the setting.
       - `value` - New value.
       - `init` Boolean - Indicates if this function is called when initiating the settings.
     - `needsRestart` Boolean (optional) - Set to `true` if the settings need the page to be refreshed or the client to be restarted.
