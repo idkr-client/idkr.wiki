@@ -12,6 +12,7 @@ With git:
 ```sh
 git clone --depth 1 https://github.com/Mixaz017/idkr.git
 ```
+`--depth 1` argument is optional. However, it makes cloning faster by truncating commit logs. If you want the full commit log, omit this argument.
 
 To update your local repository:
 ```sh
