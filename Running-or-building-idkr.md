@@ -22,7 +22,7 @@ git pull
 If you don't want to use git or don't have it, [Download ZIP](https://github.com/Mixaz017/idkr/archive/master.zip) and extract. You have to do this every time you want to update the client, so I recommend using git instead.
 
 ### Run Or Build the Client
-After downloading the client's source code, make sure to install it's needed dependencies by typing:
+After downloading the client's source code, make sure to install it's needed dependencies **in the source code directory** by typing:
 ```sh
 npm install
 ```
