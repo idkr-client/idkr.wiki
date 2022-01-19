@@ -12,9 +12,10 @@ This tutorial also assumes you have basic knowledge about computer terminologies
 ### Downloading The Source Code
 Clone the idkr repository with git:
 ```sh
-git clone --depth 1 https://github.com/Mixaz017/idkr.git
+git clone --depth 1 --no-single-branch https://github.com/Mixaz017/idkr.git
 ```
-`--depth 1` argument is optional. However, it makes cloning faster by truncating commit logs. If you want the full commit log, omit this argument.
+Note: `--depth 1 --no-single-branch` arguments are optional. However, it makes cloning faster by truncating commit logs. If you want the full commit log, omit these arguments.  
+Note: If you want to build/run Electron v9.x version, run `git checkout electron-v9` before continuing.
 
 Get inside the `idkr` directory you just cloned:
 ```sh
