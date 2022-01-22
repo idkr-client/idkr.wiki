@@ -46,4 +46,5 @@ If you want to build the client:
 ```sh
 npm run dist
 ```
-This will make a new directory called `dist` containing the executable binary files (`.exe`, `.dmg` or `.AppImage`). Running these will install or run the client.
+This will make a new directory called `dist` containing the executable binary files (`.exe`, `.dmg` or `.AppImage`). Running these will install or run the client.  
+Note: If you are on x64 Linux, this command might fail. In that case, try `npm run dist -- --x64`. This will skip building ia32 binary.
