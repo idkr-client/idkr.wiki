@@ -1,5 +1,5 @@
 ## Running/Building idkr from the source code	 
-Pre-built releases are cool but you may want to use the latest features/bugfixes.
+Pre-built releases are cool, but you may want to use the latest features/bugfixes.  
 This is a simple tutorial on how to get the idkr source code, install dependencies, and run or build the client.  
 
 ### Requirements
@@ -56,4 +56,4 @@ If you want to build the client:
 npm run dist
 ```
 This will make a new directory called `dist` containing the executable binary files (`.exe`, `.dmg` or `.AppImage`). Executing these will install or run the client.  
-Note: If you are on x64 Linux, this command might fail. In that case, enable Multilib. For apt, run `sudo apt install g++-multilib`. For Arch/pacman, see https://wiki.archlinux.org/title/Official_repositories#multilib .
+Note: If you are on 64-bit Linux, this command might fail. In that case, enable Multilib. For apt, run `sudo apt install g++-multilib`. For Arch/pacman, see [ArchWiki](https://wiki.archlinux.org/title/Official_repositories#multilib).
