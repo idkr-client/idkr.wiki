@@ -21,7 +21,7 @@ This tutorial also assumes you have basic knowledge about computer terminologies
 ### Downloading The Source Code
 Clone the idkr repository with git:
 ```sh
-git clone --depth 1 --no-single-branch https://github.com/Mixaz017/idkr.git
+git clone --depth 1 --no-single-branch https://github.com/idkr-client/idkr.git
 ```
 Note: `--depth 1 --no-single-branch` arguments are optional. However, it makes cloning faster by truncating commit logs. If you want the full commit log, omit these arguments.  
 Note: If you want to build/run Electron v9.x version, run `git checkout electron-v9` before continuing.
@@ -36,7 +36,7 @@ To update your local repository:
 git pull
 ```
 
-If you don't want to use git or don't have it, [Download ZIP](https://github.com/Mixaz017/idkr/archive/master.zip) and extract. You have to do this every time you want to update the client, so I recommend using git instead.
+If you don't want to use git or don't have it, [Download ZIP](https://github.com/idkr-client/idkr/archive/master.zip) and extract. You have to do this every time you want to update the client, so I recommend using git instead.
 
 ### Run Or Build the Client
 After downloading the client's source code, make sure to install it's needed dependencies **in the source code directory** by typing:
