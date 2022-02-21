@@ -5,10 +5,10 @@ This is a simple tutorial on how to get the idkr source code, install dependenci
 ### Requirements
 To run/build idkr, you'll need:
 - [Node.js](https://nodejs.org/en/download/)
-  - To check if Node.js is installed, run `node -v`.
+  - To check if Node.js is installed, run `node -version`.
 - [npm](https://www.npmjs.com/get-npm)
   - Usually comes with Node.js. If it doesn't, install it manually.
-  - To check if npm is installed, run `npm -v`.
+  - To check if npm is installed, run `npm -version`.
 - [node-gyp dependencies](https://github.com/nodejs/node-gyp#installation)
   - If you are on Windows and installing Node.js with an installer, it may ask if you want to install "Tools for Native Modules". This is referring to node-gyp dependencies, so make sure to check the checkbox.
   - If you are on macOS or Linux, or on Windows but didn't check the checkbox mentioned above, follow [these instructions](https://github.com/nodejs/node-gyp#installation).
@@ -56,4 +56,4 @@ If you want to build the client:
 npm run dist
 ```
 This will make a new directory called `dist` containing the executable binary files (`.exe`, `.dmg` or `.AppImage`). Executing these will install or run the client.  
-Note: If you are on 64-bit Linux, this command might fail. In that case, enable Multilib. For apt, run `sudo apt install g++-multilib`. For Arch/pacman, see [ArchWiki](https://wiki.archlinux.org/title/Official_repositories#multilib).
+Note: If you are on 64-bit Linux, this command might fail, with the error log complaining about a missing file. In that case, try building with only the x64 target: `npm run dist -- --linux AppImage:x64`
