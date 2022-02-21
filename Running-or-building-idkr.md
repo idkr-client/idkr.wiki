@@ -5,10 +5,10 @@ This is a simple tutorial on how to get the idkr source code, install dependenci
 ### Requirements
 To run/build idkr, you'll need:
 - [Node.js](https://nodejs.org/en/download/)
-  - To check if Node.js is installed, run `node -version`.
+  - To check if Node.js is installed, run `node --version`.
 - [npm](https://www.npmjs.com/get-npm)
   - Usually comes with Node.js. If it doesn't, install it manually.
-  - To check if npm is installed, run `npm -version`.
+  - To check if npm is installed, run `npm --version`.
 - [node-gyp dependencies](https://github.com/nodejs/node-gyp#installation)
   - If you are on Windows and installing Node.js with an installer, it may ask if you want to install "Tools for Native Modules". This is referring to node-gyp dependencies, so make sure to check the checkbox.
   - If you are on macOS or Linux, or on Windows but didn't check the checkbox mentioned above, follow [these instructions](https://github.com/nodejs/node-gyp#installation).
