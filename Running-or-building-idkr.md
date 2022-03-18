@@ -33,6 +33,7 @@ cd idkr
 
 To update your local repository:
 ```sh
+git fetch
 git pull
 ```
 
