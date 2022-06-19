@@ -14,4 +14,4 @@ It can be changed with the Resource Swapper Path setting.
 
 To use a custom CSS, create a folder named `css` inside your swap folder, and put your CSS file in it. The files have to be named `main_custom.css` for game windows, and `social_custom.css` for social windows. 
 
-**Note**: Make sure that you're changing the **file type** when renaming it, else it won't work.
+**Note**: Make sure the file extensions are visible if you're renaming files from graphical file managers, as some file managers hides certain file extensions by default.
