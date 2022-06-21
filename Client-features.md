@@ -39,7 +39,7 @@ Most of "Control" key can be replaced by "Command" key in macOS.
 | Shift + F5 | Force Reload |
 | F6 (Game window) | Navigate to Main Page (Seek Match) |
 | F11 | Toggle Full Screen |
-| Control + Shift + I (WL)<br>Command + Option + I (M) | Toggle Developer Tools |
+| Control + Shift + I (WL)<br>Command + Option + I (M)<br>F12 | Toggle Developer Tools |
 | Alt + Left (WL)<br>Command + Left (M) | Go Back |
 | Alt + Right (WL)<br>Command + Right (M) | Go Forward |
 | Control + F1 | Reset Client Settings |
